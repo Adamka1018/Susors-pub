@@ -1,4 +1,6 @@
-
+* { 
+    -webkit-user-drag: none;
+}
 
 body {
     background-color: #2b110d;
