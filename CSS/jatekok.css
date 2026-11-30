@@ -1,3 +1,7 @@
+* {
+    user-select: none;
+    -webkit-user-drag: none;
+}
 
 .modal {
     display: none;
