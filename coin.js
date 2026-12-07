@@ -14,11 +14,13 @@ Fej_Btn.addEventListener("click", function(){
     console.log(szam);
     if(szam === 1)
     {
-        alert("Fej");
+        Eredmeny.innerText="Fej";
+        Vege.innerText="Jól tippeltél, a szerencse most veled van!";
     }
     else if(szam === 2)
     {
-        alert("Írás");
+        Eredmeny.innerText="Írás";
+        Vege.innerText="Ez most nem jött be, az érme az írás oldalára esett!"
     }
 
 }});
@@ -29,11 +31,13 @@ Iras_Btn.addEventListener("click", function(){
     console.log(szam);
     if(szam === 1)
     {
-        alert("Írás");
+        Eredmeny.innerText="Írás";
+        Vege.innerText="Jól tippeltél, az érme az írás oldalára esett!"
     }
     else if(szam === 2)
     {
-        alert("Fej");
+        Eredmeny.innerText="Fej";
+        Vege.innerText="Ez most nem jött be, az érme a fej oldalára esett!"
     }
 
 }});
