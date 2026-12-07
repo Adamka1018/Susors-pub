@@ -1,9 +1,10 @@
 body {
       background: linear-gradient(
-        135deg,
-        #f4f81c,
-        hsl(59, 76%, 39%),
-        #f0ed57
+        #3a015c,
+        #4f0147,
+        #35012c,
+        #290025,
+        #11001c
     );
     background-size: 400% 400%;
     animation: atvaltozas 10s infinite;
@@ -24,7 +25,8 @@ body {
 }
 
 .bar {
-    background-color: #681e1c;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    border: solid #290025;
     justify-content: space-between;
     text-align: center;
     display: flex;
@@ -37,7 +39,6 @@ body {
     height: 12vh;
     margin: 13px;
     transition: 0.4s ease-in-out;
-    background-color:#31120e;
     border-radius: 20px;
 }
 nav {
@@ -55,14 +56,13 @@ nav {
     padding: 6px;
     color: white;
     border-radius: 9px;
-    background-color: #2e0b06;
     transition: 0.3s ease-in-out;
+    box-shadow: 0 0 12px rgba(130, 45, 190, 0.7);
 }
 .a_hover:hover {
     transition: 0.3s ease-in-out;
     font-size: 45;
     padding: 7px;
-    color: white;
     margin: 12px;
 }
 
@@ -101,15 +101,40 @@ h1 {
     height: 70px;
     margin: 0;
     padding: 7px;
-    color: black;
-    background-color: #f0ed57;
+    color: white;
+    background: linear-gradient(
+        270deg,
+        #16052b,
+        #421675,
+        #a12be0,
+        #6826a0,
+        #16052b
+    );
+    background-size: 300% 300%;
+    animation: neonMozgas 10s infinite;
     border-radius: 10px;
     border: none;
     cursor: pointer;
     font-family: monospace;
     font-size: 40px;
-    box-shadow: 0 0 20px rgba(0, 0, 0, 1.9);
+    box-shadow: 0 0 12px rgba(130, 45, 190, 0.7);
 }
+
+@keyframes neonMozgas {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+
 
 .Gombok {
     display: flex;
