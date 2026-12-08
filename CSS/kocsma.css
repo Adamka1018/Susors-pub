@@ -23,11 +23,6 @@ body {
     background-color:#31120e;
     border-radius: 20px;
 }
-#logos:hover {
-    width: 8vw;
-    height: 13.5vh;
-    transition: 0.4s ease-in-out;
-}
 
 nav {
     text-decoration: none;

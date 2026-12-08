@@ -4,18 +4,38 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Slot</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+25&display=swap" rel="stylesheet">
     <link rel="icon" type="image/png" href="./IKT/Kepek/félkarú.png">
+    <link rel="stylesheet" href="./CSS/slots.css">
 </head>
 <body>
     <header class="bar">
         <a href="main.html"><img src="./IKT/kepek/logo.png" alt="logo" id="logos"></a>
-        <audio id="zene" src="bg.mp3"></audio>
-        <button onclick="document.getElementById('zene').play()" style="background-color: #2e0b06; color: white;">🎵 Noir Tom</button>
         <nav class="jersey-25-regular">
             <ul><a href="main.html" class="a_hover">Kezdőlap</a></ul>
             <ul><a href="main.html" class="a_hover">Vissza</a></ul>
         </nav>
     </header>
     <br>
+    <br>
+    <br>
+    <main>
+        <div class="Slot-keret">
+            <div class="Szoveg">
+                <h1 class="jersey-25-regular">Az élethez némi kockázat is kell</h1>
+                <p class="jersey-25-regular">Nyomd meg a gombot, és nézd meg nyersz-e!</p> <br>
+                
+            </div>
+            <img src="./IKT/kepek/slotsgiff.gif" alt="">
+            <p id="Eredmeny" class="jersey-25-regular">Ide jön az eredmény: </p>
+            <br>
+            <div class="Gombok">
+                <button id="Porgetes" class="jersey-25-regular" class="Gomb">Pörgetés</button>
+                <input type="number" name="" id="balance" class="Gomb" placeholder="Egyenleged" class="jersey-25-regular">
+            </div>
+        </div>
+    </main>
 </body>
 </html>
