@@ -5,17 +5,41 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Roulette</title>
     <link rel="icon" type="image/png" href="./IKT/Kepek/roulette.png">
+    <link rel="stylesheet" href="./CSS/Roulette.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+25&display=swap" rel="stylesheet">
 </head>
 <body>
     <header class="bar">
         <a href="main.html"><img src="./IKT/kepek/logo.png" alt="logo" id="logos"></a>
         <audio id="zene" src="bg.mp3"></audio>
-        <button onclick="document.getElementById('zene').play()" style="background-color: #2e0b06; color: white;">🎵 Noir Tom</button>
+        <button onclick="document.getElementById('zene').play()" style="background-color: #2e0b06; color: white;" class="jersey-25-regular">🎵 Noir Tom</button>
         <nav class="jersey-25-regular">
             <ul><a href="main.html" class="a_hover">Kezdőlap</a></ul>
             <ul><a href="main.html" class="a_hover">Vissza</a></ul>
         </nav>
     </header>
     <br>
+    <br>
+    <main>
+        <div class="Slot-keret">
+            <div class="Szoveg">
+                <h1 class="jersey-25-regular">Rulett kerék</h1>
+                <p class="jersey-25-regular">Jobb, mint az orosz rulett, itt legalábbis kisebb a kockázat</p> <br>
+                
+            </div>
+            <img src="./IKT/kepek/pixel-rulett.gif" alt="">
+            <p id="Eredmeny" class="jersey-25-regular">Ide jön az eredmény: </p>
+            <br>
+            <div class="Gombok">
+                <button id="Porgetes" class="jersey-25-regular" class="Gomb">Pörgetés</button>
+                <input type="text" name="" id="balance" class="Gomb" placeholder="Pontos szám" class="jersey-25-regular">
+                <button class="jersey-25-regular" class="Gomb" id="Porgetes">Piros</button>
+                <button class="jersey-25-regular" class="Gomb" id="Porgetes">Fekete</button>
+                <button class="jersey-25-regular" class="Gomb" id="Porgetes">Zöld-0</button>
+            </div>
+        </div>
+    </main>
 </body>
 </html>
