@@ -9,10 +9,10 @@ porgetes.addEventListener("click", () => {
     let szimbolum2 = szimbolumok[Math.floor(Math.random() * szimbolumok.length)];
     let szimbolum3 = szimbolumok[Math.floor(Math.random() * szimbolumok.length)];
     if(szimbolum1 === szimbolum2 && szimbolum2 === szimbolum3){
-        eredmeny.innerText = szimbolum1 + " " + szimbolum2 + " " + szimbolum3;
+        eredmeny.innerText = "A te pörgetésed: " + szimbolum1 + " " + szimbolum2 + " " + szimbolum3;
         kijelzo.innerText = "Nyertél!";
     } else {
-        eredmeny.innerText = szimbolum1 + " " + szimbolum2 + " " + szimbolum3;
+        eredmeny.innerText = "A te pörgetésed: " + szimbolum1 + " " + szimbolum2 + " " + szimbolum3;
         kijelzo.innerText = "Vesztettél!";
     }
 });
