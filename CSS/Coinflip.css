@@ -61,15 +61,10 @@ nav {
     color: white;
     border-radius: 9px;
     transition: 0.3s ease-in-out;
-    box-shadow: 0 0 12px rgba(130, 45, 190, 0.7);
 }
 .a_hover:hover {
-    transition: 0.3s ease-in-out;
-    font-size: 45;
-    padding: 7px;
-    margin: 12px;
+    text-decoration: underline !important;
 }
-
 .jersey-25-regular {
   font-family: "Jersey 25", sans-serif;
   font-weight: 400;

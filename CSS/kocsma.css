@@ -1,11 +1,16 @@
-* { 
+* {
+    box-sizing: border-box;
     -webkit-user-drag: none;
 }
 
-body {
+html, body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
     background-color: #2b110d;
     font-family: monospace;
 }
+
 .bar {
     background-color: #681e1c;
     justify-content: space-between;
@@ -16,13 +21,14 @@ body {
     margin: 5px;
     border-radius: 20px;
 }
+
 #logos {
     width: 7rem;
     height: 7rem;
     aspect-ratio: 1/1;
     margin: 13px;
     transition: 0.4s ease-in-out;
-    background-color:#31120e;
+    background-color: #31120e;
     border-radius: 20px;
 }
 
@@ -33,6 +39,7 @@ nav {
     color: inherit;
     margin: 9px;
 }
+
 .a_hover {
     text-decoration: none !important;
     font-size: 30px;
@@ -41,61 +48,60 @@ nav {
     padding: 6px;
     color: white;
     border-radius: 9px;
-    /* background-color: #2e0b06; */
     transition: 0.3s ease-in-out;
 }
+
 .a_hover:hover {
-    /* transition: 0.3s ease-in-out; */
-    /* font-size: 45px; */
-    /* padding: 7px; */
-    /* color: white; */
-    /* margin: 12px; */
     text-decoration: underline !important;
 }
+
 h4 {
     font-size: 30px;
     color: aliceblue;
     padding: 5px;
 }
-#kezdolap{
+
+#kezdolap {
     display: block;
     justify-content: center;
     text-align: center;
-    
 }
+
 h1 {
-   font-size: 70px; 
-   color: white;
-   text-align: center;
+    font-size: 70px;
+    color: white;
+    text-align: center;
 }
+
 h3 {
     font-size: 30px;
     color: white;
 }
+
 #kocsmas_bacsi {
     transition: transform 1s ease;
-    
 }
+
 #kocsmas_bacsi:hover {
     transform: rotate(10deg);
-    
 }
+
 #noir {
     transition: transform 1s ease;
     background: none;
     border: none;
     cursor: default;
 }
+
 #noir:hover {
-   transform: rotate(10deg);
+    transform: rotate(10deg);
 }
+
 .jersey-25-regular {
-  font-family: "Jersey 25", sans-serif;
-  font-weight: 400;
-  font-style: normal;
+    font-family: "Jersey 25", sans-serif;
+    font-weight: 400;
+    font-style: normal;
 }
-
-
 
 .kocsmaxd {
     justify-content: center;
@@ -103,7 +109,7 @@ h3 {
     display: block;
     width: 100%;
     max-width: 800px;
-    height: 100%;
+    height: auto;
     max-height: 500px;
     margin-left: auto;
     margin-right: auto;
@@ -124,8 +130,8 @@ h3 {
 
 .block {
     animation: bezoomolas 1s linear;
-    
 }
+
 .block2 {
     animation: bezoomolas linear;
     animation-timeline: view();
@@ -151,11 +157,11 @@ h3 {
     transform: scaleX(0);
     transform-origin: right;
 }
+
 #alahuzas:hover::after {
-   transform: scaleX(1);
+    transform: scaleX(1);
     transform-origin: left;
 }
-
 
 p {
     color: white;
@@ -169,16 +175,65 @@ p {
 .kartya {
     position: relative;
     display: flex;
+    flex-wrap: wrap;
     text-align: center;
     justify-content: space-around;
     gap: 25px;
     background-color: #38100f;
     border-radius: 30px;
     margin: 8px;
-    padding: 10px;
+    padding: 16px;
     animation: eltunes linear;
     animation-timeline: view();
     animation-range: entry 0;
+}
+
+/* Különálló játék-kártyák / gombok */
+.jatek-racs {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 20px;
+    width: 100%;
+    max-width: 1100px;
+    margin: 24px auto;
+    padding: 0 16px;
+}
+
+.jatek-kartya {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 18px;
+    background-color: #38100f;
+    border: 2px solid rgba(255, 255, 255, 0.75);
+    border-radius: 16px;
+    color: #ffffff;
+    text-decoration: none;
+    transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.jatek-kartya:hover {
+    transform: translateY(-4px);
+    border-color: #ffd54f;
+    background-color: #4a1514;
+}
+
+.jatek-kartya img {
+    width: 100%;
+    max-width: 160px;
+    height: 150px;
+    object-fit: contain;
+    image-rendering: pixelated;
+}
+
+.jatek-cim {
+    font-size: 26px;
+    line-height: 1.1;
+    text-align: center;
+    color: #ffffff;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.85);
 }
 
 @keyframes eltunes {
@@ -189,4 +244,3 @@ p {
         opacity: 1;
     }
 }
-
