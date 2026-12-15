@@ -1,161 +1,173 @@
-* { 
+
+* {
+    box-sizing: border-box;
     -webkit-user-drag: none;
 }
+
+/* Alapbeállítások */
+
 body {
-      background: linear-gradient(
-        #660000,
-        #5f021f,
-        #8c001a
-    );
+    background: linear-gradient(#660000, #5f021f, #8c001a);
     background-size: 400% 400%;
     animation: atvaltozas 10s infinite;
     margin: 0;
     min-height: 100vh;
+    font-family: monospace;
 }
+
+/* Háttér animáció */
 
 @keyframes atvaltozas {
     0% {
         background-position: 0% 50%;
     }
+
     50% {
         background-position: 50% 100%;
     }
+
     100% {
         background-position: 0% 50%;
     }
 }
 
+/* Navigáció */
 
 .bar {
-    background-color: #990033;
-    justify-content: space-between;
-    text-align: center;
     display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
     font-size: larger;
-    margin: 5px;
-    border-radius: 20px;
-    box-shadow: 10px 10px 35px rgba(0, 0.15, 0, 0.15);
-}
-#logos {
-    width: 7vw;
-    height: 12vh;
-    margin: 13px;
-    transition: 0.4s ease-in-out;
-    background-color:#31120e;
-    border-radius: 20px;
+    background-color: #990033;
+    margin: 0.3rem;
+    border-radius: 1.25rem;
+    box-shadow: 0.6rem 0.6rem 2.2rem rgba(0, 0, 0, 0.15);
 }
 
+#logos {
+    width: 7rem;
+    aspect-ratio: 1 / 1;
+    margin: 0.8rem;
+    background-color: #31120e;
+    border-radius: 1.25rem;
+    transition: 0.4s ease-in-out;
+}
+
+/* Navigációs linkek */
 
 nav {
-    text-decoration: none;
     display: flex;
-    list-style: none;
-    color: inherit;
-    margin: 9px;
+    margin: 0.6rem;
 }
+
 .a_hover {
-    text-decoration: none !important;
-    font-size: 30px;
     display: flex;
-    margin: 10px;
-    padding: 6px;
+    text-decoration: none;
+    font-size: 1.8rem;
+    margin: 0.6rem;
+    padding: 0.4rem;
     color: white;
-    border-radius: 9px;
+    border-radius: 0.6rem;
     transition: 0.3s ease-in-out;
 }
+
 .a_hover:hover {
-    text-decoration: underline !important;
+    text-decoration: underline;
 }
+
+/* Betűtípus */
 
 .jersey-25-regular {
-  font-family: "Jersey 25", sans-serif;
-  font-weight: 400;
-  font-style: normal;
+    font-family: "Jersey 25", sans-serif;
+    font-weight: 400;
+    font-style: normal;
 }
 
+/* Slotgép fő kártya */
+
 .jatekkartya {
-    display: block;
     position: relative;
-    margin-left: auto;
-    margin-right: auto;
-    padding: 1px;
-    width: 40vw;
-    height: 78.3vh;
-    justify-content: center;
+    margin: 0 auto;
+    padding: 0.1rem;
+    width: 40rem;
+    min-height: 45rem;
     text-align: center;
     background-color: white;
-    border-radius: 20px;
-    box-shadow: 0 0 20px rgba(0, 0, 0, 1.9);
+    border-radius: 1.25rem;
+    box-shadow: 0 0 1.25rem rgba(0, 0, 0, 0.5);
 }
+
+/* Slotgép kerete */
+
 .Slot-keret {
-    display: block;
     background-color: #8c001a;
-    box-shadow: 0 0 20px rgba(0, 0, 0, 1.9);
-    border-radius: 10px;
+    box-shadow: 0 0 1.25rem rgba(0, 0, 0, 0.5);
+    border-radius: 0.6rem;
     margin: auto;
-    padding: 10px;
+    padding: 0.6rem;
     width: 100%;
-    max-width: 40vw;
-    height: 100%;
-    max-height: 55vh;
+    max-width: 40rem;
+    max-height: 35rem;
 }
-.Szoveg, p{
-    justify-content: center;
+
+/* Szövegdoboz */
+
+.Szoveg,
+p {
     text-align: center;
     background-color: #ff9000;
     width: 100%;
-    height: 100%;
+    max-width: 28rem;
     margin: auto;
-    max-height: 28.5vw;
-    padding: 0.5px;
-    max-width: 28vw;
-    border-radius: 10px;
+    padding: 0.3rem;
+    border-radius: 0.6rem;
 }
+
+/* Képek */
+
 img {
     display: block;
-    border-radius: 10px;
     margin: 0 auto;
     width: 100%;
-    max-width: 12vw;
-    height: 100%;
-    max-height: 25vh;
-    padding: 5px;
+    max-width: 12rem;
+    height: auto;
+    max-height: 25rem;
+    padding: 0.3rem;
+    border-radius: 0.6rem;
 }
 
-.Gombok{
+/* Gombok */
+
+.Gombok {
     display: flex;
+    justify-content: center;
+    gap: 0.6rem;
+}
 
-}
-.Gomb {
-    gap: 10px;
-    margin: 0 auto;
-    width: 100%;
-    max-width: 10vw;
-    height: 100%;
-    max-height: 25vh;
-    text-decoration: none;
-    border: none;
-    border-radius: 5px;
-    box-shadow: 0 0 20px rgba(0, 0, 0, 1.9);
-    background-color: #6f1d1b;
-    color: white;
-}
+.Gomb,
 #Porgetes {
     margin: 0 auto;
     width: 100%;
-    max-width: 10vw;
-    height: 100%;
-    max-height: 25vh;
+    max-width: 10rem;
+    min-height: 2.5rem;
+    padding: 0.5rem;
     text-decoration: none;
     border: none;
-    border-radius: 5px; 
-    box-shadow: 0 0 20px rgba(0, 0, 0, 1.9);
-    color: white;
+    border-radius: 0.3rem;
+    box-shadow: 0 0 1.25rem rgba(0, 0, 0, 0.5);
     background-color: #6f1d1b;
+    color: white;
+    cursor: pointer;
+}
+
+/* Pörgetés gomb */
+
+#Porgetes {
     transition: 0.5s ease-in-out;
 }
+
 #Porgetes:hover {
     color: #432818;
-    gap: 10px;
     background-color: #ff9000;
 }

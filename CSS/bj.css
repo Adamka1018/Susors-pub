@@ -1,94 +1,125 @@
-* { 
+
+* {
+    box-sizing: border-box;
     -webkit-user-drag: none;
 }
+
+/* Alapbeállítások */
+
 body {
+    margin: 0;
     background-color: #142e12;
+    font-family: monospace;
 }
+
+/* Navigáció */
 
 .bar {
-    background-color: #681e1c;
-    justify-content: space-between;
-    text-align: center;
     display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
     font-size: larger;
-    margin: 5px;
-    border-radius: 20px;
-}
-#logos {
-    width: 7vw;
-    height: 12vh;
-    margin: 13px;
-    transition: 0.4s ease-in-out;
-    background-color:#31120e;
-    border-radius: 20px;
+    background-color: #681e1c;
+    margin: 0.3rem;
+    border-radius: 1.25rem;
 }
 
+#logos {
+    width: 7rem;
+    aspect-ratio: 1 / 1;
+    margin: 0.8rem;
+    background-color: #31120e;
+    border-radius: 1.25rem;
+    transition: 0.4s ease-in-out;
+}
 
 nav {
-    text-decoration: none;
     display: flex;
-    list-style: none;
-    color: inherit;
-    margin: 9px;
+    margin: 0.6rem;
 }
+
 .a_hover {
-    text-decoration: none !important;
-    font-size: 30px;
     display: flex;
-    margin: 10px;
-    padding: 6px;
+    text-decoration: none;
+    font-size: 1.8rem;
+    margin: 0.6rem;
+    padding: 0.4rem;
     color: white;
-    border-radius: 9px;
+    border-radius: 0.6rem;
     transition: 0.3s ease-in-out;
 }
+
 .a_hover:hover {
-    text-decoration: underline !important;
+    text-decoration: underline;
 }
+/* Betűtípus */
 
 .jersey-25-regular {
-  font-family: "Jersey 25", sans-serif;
-  font-weight: 400;
-  font-style: normal;
+    font-family: "Jersey 25", sans-serif;
+    font-weight: 400;
+    font-style: normal;
 }
+
+/* Blackjack kártya */
 
 .jatekkartya {
-    display: block;
     position: relative;
-    margin-left: auto;
-    margin-right: auto;
-    padding: 1px;
-    width: 40vw;
-    height: 78.3vh;
-    justify-content: center;
+    margin: 0 auto;
+    padding: 0.6rem;
+    width: min(40rem, 95%);
+    min-height: 78.3vh;
     text-align: center;
     background-color: white;
-    border-radius: 20px;
-    box-shadow: 0 0 20px rgba(0, 0, 0, 1.9);
+    border-radius: 1.25rem;
+    box-shadow: 0 0 1.25rem rgba(0, 0, 0, 0.5);
 }
+
+/* Dealer */
 
 .diler {
-    font-size: 22px;
+    font-size: 1.4rem;
 }
+
+/* Gombok elrendezése */
 
 .Gombok {
-    margin: 0 auto;
-    padding: 0;
-    gap: 15px;
     display: flex;
     justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.9rem;
+    margin: 0 auto;
+    padding: 0.6rem;
+}
 
-}
+/* Gombok és beviteli mező */
+
 .Gomb {
-    color: white;
+    width: 8.1rem;
+    min-height: 2.6rem;
+    padding: 0.5rem 0.75rem;
     border: none;
+    border-radius: 0.4rem;
     background-color: #8914b8;
-    width: 100%;
-    max-width: 10vw;
-    height: 100%;
-    max-height: 4vw;
-    border-radius: 6px;
-    transition: 0.6s ease-in-out;
+    color: white;
+    font-size: 1.1rem;
+    text-align: center;
+    transition: background-color 0.3s ease-in-out;
+    cursor: pointer;
 }
-.Gomb:hover{
+
+.Gomb:hover {
     background-color: #c368e7;
+}
+
+/* Beviteli mező */
+
+input.Gomb {
+    width: 10.6rem;
+    background-color: #5c2670;
+}
+
+input.Gomb:focus {
+    outline: 0.125rem solid #c368e7;
 }
