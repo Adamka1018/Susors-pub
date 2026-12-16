@@ -162,14 +162,14 @@ p {
 
 /* Aláhúzás animáció */
 
-#alahuzas {
+.alahuzas {
     position: relative;
     width: max-content;
     margin: 0 auto;
     text-decoration: none;
 }
 
-#alahuzas::after {
+.alahuzas::after {
     content: "";
     position: absolute;
     top: 100%;
@@ -182,7 +182,7 @@ p {
     transition: transform 0.3s;
 }
 
-#alahuzas:hover::after {
+.alahuzas:hover::after {
     transform: scaleX(1);
     transform-origin: left;
 }
